@@ -1,0 +1,11 @@
+.git
+.next
+node_modules
+npm-debug.log
+data
+.env
+.env.*
+!.env.example
+coverage
+__pycache__
+.pytest_cache
